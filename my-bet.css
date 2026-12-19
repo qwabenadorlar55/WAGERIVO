@@ -1,0 +1,285 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f4f6;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* HEADER */
+.bets-header {
+    background: #151515;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #e60023;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e60023;
+}
+
+.back-home {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* MAIN CONTAINER */
+.bets-container {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* SUMMARY */
+.bet-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.summary-card span {
+    color: #777;
+    font-size: 13px;
+}
+
+.summary-card strong {
+    font-size: 22px;
+}
+
+/* BET SECTION */
+.bets-section {
+    background: white;
+    padding: 20px;
+    border-radius: 9px;
+}
+
+/* TABS */
+.bet-tabs {
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.bet-tab {
+    padding: 12px 5px;
+    border: none;
+    background: transparent;
+    color: #777;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bet-tab.active {
+    color: #e60023;
+    border-bottom: 3px solid #e60023;
+}
+
+/* TAB CONTENT */
+.bet-content {
+    display: none;
+}
+
+.bet-content.active {
+    display: block;
+}
+
+/* BET CARD */
+.bet-card {
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.bet-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.bet-reference {
+    font-size: 11px;
+    color: #888;
+    font-weight: bold;
+}
+
+.status {
+    font-size: 10px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.pending {
+    background: #fff2d9;
+    color: #b87900;
+}
+
+.won {
+    background: #dff7e7;
+    color: #138342;
+}
+
+.lost {
+    background: #ffe2e2;
+    color: #c62828;
+}
+
+/* MATCH DETAILS */
+.bet-match {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.bet-match strong {
+    font-size: 16px;
+}
+
+.bet-match span {
+    font-size: 12px;
+    color: #888;
+}
+
+/* SELECTION */
+.bet-selection {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background: #f7f7f7;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+/* BET DETAILS */
+.bet-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.bet-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bet-details small {
+    color: #888;
+    font-size: 11px;
+}
+
+.bet-details strong {
+    font-size: 13px;
+}
+
+.bet-date {
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+    margin-top: 15px;
+    font-size: 11px;
+    color: #888;
+}
+
+/* NOTICE */
+.demo-notice {
+    text-align: center;
+    font-size: 11px;
+    color: #888;
+    margin-top: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+    .bets-container {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .bet-summary {
+        gap: 8px;
+    }
+
+    .summary-card {
+        padding: 13px 9px;
+    }
+
+    .summary-card span {
+        font-size: 10px;
+    }
+
+    .summary-card strong {
+        font-size: 17px;
+    }
+
+    .bets-section {
+        padding: 13px;
+    }
+
+    .bet-card {
+        padding: 13px;
+    }
+
+    .bet-details {
+        gap: 6px;
+    }
+
+    .bet-details strong {
+        font-size: 11px;
+    }
+
+    .bet-details small {
+        font-size: 10px;
+    }
+
+    .bet-selection {
+        gap: 8px;
+        font-size: 11px;
+    }
+}

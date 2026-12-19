@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bets | WAGERIVO</title>
+    <link rel="stylesheet" href="my-bets.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="bets-header">
+        <a href="index.html" class="logo">
+            WAGER<span>IVO</span>
+        </a>
+
+        <a href="index.html" class="back-home">← Home</a>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="bets-container">
+
+        <div class="page-heading">
+            <h1>My Bets</h1>
+            <p>Manage and track your betting activity.</p>
+        </div>
+
+        <!-- BET SUMMARY -->
+        <section class="bet-summary">
+
+            <div class="summary-card">
+                <span>Open Bets</span>
+                <strong id="openCount">2</strong>
+            </div>
+
+            <div class="summary-card">
+                <span>Settled Bets</span>
+                <strong id="settledCount">2</strong>
+            </div>
+
+            <div class="summary-card">
+                <span>Total Stake</span>
+                <strong>GH₵ 100.00</strong>
+            </div>
+
+        </section>
+
+        <!-- BET TABS -->
+        <section class="bets-section">
+
+            <div class="bet-tabs">
+                <button class="bet-tab active" data-tab="open">
+                    Open Bets
+                </button>
+
+                <button class="bet-tab" data-tab="settled">
+                    Settled Bets
+                </button>
+            </div>
+
+            <!-- OPEN BETS -->
+            <div class="bet-content active" id="open">
+
+                <div class="bet-card">
+
+                    <div class="bet-card-heading">
+                        <span class="bet-reference">BET ID: WR001</span>
+                        <span class="status pending">PENDING</span>
+                    </div>
+
+                    <div class="bet-match">
+                        <strong>Arsenal vs Chelsea</strong>
+                        <span>English Premier League</span>
+                    </div>
+
+                    <div class="bet-selection">
+                        <span>Selection</span>
+                        <strong>Arsenal to Win</strong>
+                    </div>
+
+                    <div class="bet-details">
+                        <div>
+                            <small>Odds</small>
+                            <strong>2.10</strong>
+                        </div>
+
+                        <div>
+                            <small>Stake</small>
+                            <strong>GH₵ 50.00</strong>
+                        </div>
+
+                        <div>
+                            <small>Potential Return</small>
+                            <strong>GH₵ 105.00</strong>
+                        </div>
+                    </div>
+
+                    <div class="bet-date">
+                        Placed: 18 December 2026
+                    </div>
+
+                </div>
+
+
+                <div class="bet-card">
+
+                    <div class="bet-card-heading">
+                        <span class="bet-reference">BET ID: WR002</span>
+                        <span class="status pending">PENDING</span>
+                    </div>
+
+                    <div class="bet-match">
+                        <strong>Real Madrid vs Barcelona</strong>
+                        <span>La Liga</span>
+                    </div>
+
+                    <div class="bet-selection">
+                        <span>Selection</span>
+                        <strong>Real Madrid to Win</strong>
+                    </div>
+
+                    <div class="bet-details">
+                        <div>
+                            <small>Odds</small>
+                            <strong>1.80</strong>
+                        </div>
+
+                        <div>
+                            <small>Stake</small>
+                            <strong>GH₵ 30.00</strong>
+                        </div>
+
+                        <div>
+                            <small>Potential Return</small>
+                            <strong>GH₵ 54.00</strong>
+                        </div>
+                    </div>
+
+                    <div class="bet-date">
+                        Placed: 18 December 2026
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SETTLED BETS -->
+            <div class="bet-content" id="settled">
+
+                <div class="bet-card">
+
+                    <div class="bet-card-heading">
+                        <span class="bet-reference">BET ID: WR003</span>
+                        <span class="status won">WON</span>
+                    </div>
+
+                    <div class="bet-match">
+                        <strong>Manchester City vs Everton</strong>
+                        <span>English Premier League</span>
+                    </div>
+
+                    <div class="bet-selection">
+                        <span>Selection</span>
+                        <strong>Manchester City to Win</strong>
+                    </div>
+
+                    <div class="bet-details">
+                        <div>
+                            <small>Odds</small>
+                            <strong>1.50</strong>
+                        </div>
+
+                        <div>
+                            <small>Stake</small>
+                            <strong>GH₵ 20.00</strong>
+                        </div>
+
+                        <div>
+                            <small>Return</small>
+                            <strong>GH₵ 30.00</strong>
+                        </div>
+                    </div>
+
+                    <div class="bet-date">
+                        Result: Won
+                    </div>
+
+                </div>
+
+
+                <div class="bet-card">
+
+                    <div class="bet-card-heading">
+                        <span class="bet-reference">BET ID: WR004</span>
+                        <span class="status lost">LOST</span>
+                    </div>
+
+                    <div class="bet-match">
+                        <strong>Liverpool vs Tottenham</strong>
+                        <span>English Premier League</span>
+                    </div>
+
+                    <div class="bet-selection">
+                        <span>Selection</span>
+                        <strong>Tottenham to Win</strong>
+                    </div>
+
+                    <div class="bet-details">
+                        <div>
+                            <small>Odds</small>
+                            <strong>3.20</strong>
+                        </div>
+
+                        <div>
+                            <small>Stake</small>
+                            <strong>GH₵ 10.00</strong>
+                        </div>
+
+                        <div>
+                            <small>Return</small>
+                            <strong>GH₵ 0.00</strong>
+                        </div>
+                    </div>
+
+                    <div class="bet-date">
+                        Result: Lost
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <p class="demo-notice">
+            Demonstration records only. No real bets or transactions have been made.
+        </p>
+
+    </main>
+
+    <script src="my-bets.js"></script>
+</body>
+</html>

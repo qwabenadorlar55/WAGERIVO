@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAGERIVO - Sports & Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP HEADER -->
+<header class="top-header">
+    <div class="header-container">
+
+        <a href="index.html" class="logo">
+            WAGE<span>RIVO</span>
+            <small>SPORTS • GAMES • ENTERTAINMENT</small>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="#football">Football</a>
+            <a href="#basketball">Basketball</a>
+            <a href="#tennis">Tennis</a>
+            <a href="#volleyball">Volleyball</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="login.html" class="login">Log In</a>
+            <a href="register.html" class="register">Join Now</a>
+        </div>
+
+    </div>
+</header>
+
+<!-- PROMOTIONAL GAMES -->
+<section class="promotions">
+
+    <button class="promo-card" data-game="lucky">
+        ⚽
+        <small>Lucky Numbers</small>
+    </button>
+
+    <button class="promo-card" data-game="virtuals">
+        🏟️
+        <small>Virtuals</small>
+    </button>
+
+    <button class="promo-card" data-game="cashback">
+        🎮
+        <small>Cashback</small>
+    </button>
+
+    <button class="promo-card" data-game="jet">
+        🚀
+        <small>WAGERIVO Jet</small>
+    </button>
+
+    <button class="promo-card" data-game="hero">
+        🏆
+        <small>WAGERIVO Hero</small>
+    </button>
+
+</section>
+
+<section id="promo-display" class="promo-display">
+    <h3>Welcome to WAGERIVO</h3>
+    <p>Select a promotional game to explore.</p>
+</section>
+
+<!-- SPORTS NAVIGATION -->
+<section class="sports-menu" id="sportsMenu">
+
+    <button class="sports-menu-item" data-action="all-sports">
+        <span>⚽</span>
+        <small>All Sports</small>
+    </button>
+
+    <button class="sports-menu-item" data-action="live">
+        <span>📺</span>
+        <small>Live</small>
+    </button>
+
+    <button class="sports-menu-item" data-action="load-code">
+        <span>♧</span>
+        <small>Load Code</small>
+    </button>
+
+    <button class="sports-menu-item" data-action="games">
+        <span>✈️</span>
+        <small>Games</small>
+    </button>
+
+    <button class="sports-menu-item" data-action="virtuals">
+        <span>🏆</span>
+        <small>Virtuals</small>
+    </button>
+
+    <button class="sports-menu-item" data-action="more">
+        <span>•••</span>
+        <small>More</small>
+    </button>
+
+</section>
+
+<p id="sportsMenuMessage"></p>
+
+<!-- FOOTBALL SHORTCUTS -->
+<section class="shortcuts"id="sports">
+    <button class="shortcut active" data-filter="today">
+        Today's<br>Football
+    </button>
+
+    <button class="shortcut" data-filter="upcoming">
+        Football in<br>Next 3 Hours
+    </button>
+
+    <button class="shortcut" data-filter="premier">
+        England<br>Premier League
+    </button>
+
+    <button class="shortcut" data-filter="laliga">
+        Spain<br>La Liga
+    </button>
+</section>
+
+<p id="filter-message">
+    Showing today's football matches
+</p>
+
+<!-- MAIN TABS -->
+<section class="main-tabs">
+    <button>Hot</button>
+    <button class="active">Matches</button>
+    <button>Games</button>
+    <button>Codes</button>
+    <button>Virtuals</button>
+    <button>Live</button>
+</section>
+
+<!-- LEAGUES -->
+<section class="leagues-section" id="leagues">
+
+    <div class="section-heading">
+        <h2>POPULAR LEAGUES</h2>
+        <a href="#all-leagues">View All</a>
+    </div>
+
+    <div class="leagues-container">
+
+        <button class="league-item" data-league="Premier League">
+            <span>🏆</span>
+            <p>Premier League</p>
+            <small>England</small>
+        </button>
+
+        <button class="league-item" data-league="La Liga">
+            <span>🏆</span>
+            <p>La Liga</p>
+            <small>Spain</small>
+        </button>
+
+        <button class="league-item" data-league="Serie A">
+            <span>🏆</span>
+            <p>Serie A</p>
+            <small>Italy</small>
+        </button>
+
+        <button class="league-item" data-league="Bundesliga">
+            <span>🏆</span>
+            <p>Bundesliga</p>
+            <small>Germany</small>
+        </button>
+
+        <button class="league-item" data-league="Ligue 1">
+            <span>🏆</span>
+            <p>Ligue 1</p>
+            <small>France</small>
+        </button>
+
+        <button class="league-item" data-league="Champions League">
+            <span>⭐</span>
+            <p>Champions League</p>
+            <small>Europe</small>
+        </button>
+
+        <button class="league-item" data-league="Ghana Premier League">
+            <span>🇬🇭</span>
+            <p>Ghana Premier League</p>
+            <small>Ghana</small>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- FEATURED MATCH -->
+<section class="featured-match" id="featuredMatch">
+
+    <div class="featured-heading">
+        <h2>⭐ FEATURED MATCH</h2>
+        <span class="featured-tag">TOP MATCH</span>
+    </div>
+
+    <div class="match-league">
+        <span>🏆</span>
+        <span>ENGLISH PREMIER LEAGUE</span>
+    </div>
+
+    <div class="match-info">
+        <span>DEMO FIXTURE</span>
+        <span>Kick-off: 20:00</span>
+    </div>
+
+    <div class="featured-teams">
+
+        <div class="featured-team">
+            <div class="team-icon">🔴</div>
+            <h3>Arsenal</h3>
+            <small>Home</small>
+        </div>
+
+        <div class="match-center">
+            <span>VS</span>
+            <small>18 DEC</small>
+        </div>
+
+        <div class="featured-team">
+            <div class="team-icon">🔵</div>
+            <h3>Chelsea</h3>
+            <small>Away</small>
+        </div>
+
+    </div>
+
+    <div class="odds-heading">
+        <span>1X2 MATCH RESULT</span>
+        <small>DEMO ODDS</small>
+    </div>
+
+    <div class="featured-odds">
+
+        <button class="featured-odd" data-selection="Home Win">
+            <small>1</small>
+            <strong>2.10</strong>
+        </button>
+
+        <button class="featured-odd" data-selection="Draw">
+            <small>X</small>
+            <strong>3.20</strong>
+        </button>
+
+        <button class="featured-odd" data-selection="Away Win">
+            <small>2</small>
+            <strong>3.40</strong>
+        </button>
+
+    </div>
+
+    <div class="featured-footer">
+        <span id="featuredMessage">Select an outcome to preview your selection.</span>
+        <button type="button" id="clearFeatured">Clear</button>
+    </div>
+
+</section>
+
+<!-- LIVE SPORTS -->
+<section class="live-sports" id="liveSports">
+
+    <div class="live-heading">
+        <h2><span class="live-dot"></span> LIVE SPORTS</h2>
+        <a href="#all-live">View All</a>
+    </div>
+
+    <!-- LIVE MATCH 1 -->
+    <div class="live-match">
+
+        <div class="live-league">
+            <span>🏆 ENGLISH PREMIER LEAGUE</span>
+            <span class="live-status">● LIVE</span>
+        </div>
+
+        <div class="live-match-content">
+
+            <div class="live-teams">
+                <div class="live-team">
+                    <span>🔴</span>
+                    <strong>Arsenal</strong>
+                </div>
+
+                <div class="live-team">
+                    <span>🔵</span>
+                    <strong>Chelsea</strong>
+                </div>
+            </div>
+
+            <div class="live-score">
+                <strong>1 - 0</strong>
+                <span class="match-minute">64'</span>
+            </div>
+
+        </div>
+
+        <div class="live-odds">
+            <button class="live-odd" data-selection="Arsenal Win">
+                <small>1</small>
+                <strong>1.85</strong>
+            </button>
+
+            <button class="live-odd" data-selection="Draw">
+                <small>X</small>
+                <strong>3.40</strong>
+            </button>
+
+            <button class="live-odd" data-selection="Chelsea Win">
+                <small>2</small>
+                <strong>4.20</strong>
+            </button>
+        </div>
+
+        <div class="live-footer">
+            <span>12 markets</span>
+            <button type="button" class="market-button">More Markets →</button>
+        </div>
+
+    </div>
+
+
+    <!-- LIVE MATCH 2 -->
+    <div class="live-match">
+
+        <div class="live-league">
+            <span>🏆 LA LIGA</span>
+            <span class="live-status">● LIVE</span>
+        </div>
+
+        <div class="live-match-content">
+
+            <div class="live-teams">
+                <div class="live-team">
+                    <span>⚪</span>
+                    <strong>Real Madrid</strong>
+                </div>
+
+                <div class="live-team">
+                    <span>🔵</span>
+                    <strong>Barcelona</strong>
+                </div>
+            </div>
+
+            <div class="live-score">
+                <strong>2 - 1</strong>
+                <span class="match-minute">72'</span>
+            </div>
+
+        </div>
+
+        <div class="live-odds">
+            <button class="live-odd" data-selection="Real Madrid Win">
+                <small>1</small>
+                <strong>1.65</strong>
+            </button>
+
+            <button class="live-odd" data-selection="Draw">
+                <small>X</small>
+                <strong>3.80</strong>
+            </button>
+
+            <button class="live-odd" data-selection="Barcelona Win">
+                <small>2</small>
+                <strong>4.50</strong>
+            </button>
+        </div>
+
+        <div class="live-footer">
+            <span>18 markets</span>
+            <button type="button" class="market-button">More Markets →</button>
+        </div>
+
+    </div>
+
+    <p id="liveSelectionMessage" class="live-selection-message">
+        Select an outcome to preview your selection.
+    </p>
+
+</section>
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-navigation" id="bottomNavigation">
+
+    <a href="index.html" class="bottom-nav-item active">
+        <span class="nav-icon">⌂</span>
+        <small>Home</small>
+    </a>
+
+    <a href="#sports" class="bottom-nav-item">
+        <span class="nav-icon">⚽</span>
+        <small>Sports</small>
+    </a>
+
+    <a href="#liveSports" class="bottom-nav-item">
+        <span class="nav-icon live-nav-icon">●</span>
+        <small>Live</small>
+    </a>
+
+    <a href="my-bets.html" class="bottom-nav-item">
+        <span class="nav-icon">🎫</span>
+        <small>My Bets</small>
+    </a>
+
+    <a href="login.html" class="bottom-nav-item">
+        <span class="nav-icon">👤</span>
+        <small>Account</small>
+    </a>
+
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WAGERIVO | Login</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            WAGE<span>RIVO</span>
+        </div>
+
+        <div class="login-box">
+
+            <h1>Welcome Back</h1>
+
+            <p class="subtitle">
+                Login to your WAGERIVO account
+            </p>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <label for="username">
+                    Email or Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your email or username"
+                    required
+                >
+
+                <label for="password">
+                    Password
+                </label>
+
+                <div class="password-field">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        id="togglePassword">
+                        Show
+                    </button>
+
+                </div>
+
+                <!-- OPTIONS -->
+                <div class="login-options">
+
+                    <label class="remember">
+                        <input type="checkbox" id="remember">
+                        Remember Me
+                    </label>
+
+                    <a href="forgot-password.html">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <!-- LOGIN BUTTON -->
+                <button type="submit" class="login-btn">
+                    LOGIN
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <!-- REGISTER -->
+            <div class="register-link">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Create Account
+                </a>
+
+            </div>
+
+        </div>
+
+        <footer>
+            &copy; 2026 WAGERIVO. All Rights Reserved.
+        </footer>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
